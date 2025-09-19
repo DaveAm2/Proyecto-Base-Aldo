@@ -1,3 +1,4 @@
+import math
 class Operaciones:
     def __init__(self, base, exponente):
         self.base = base
@@ -9,4 +10,6 @@ class Operaciones:
     def raiz(self):
         if self.exponente == 0:
             return "No se puede calcular raíz con exponente 0"
-        return self.base ** (1 / self.exponente)
+        return math.pow(self.base,1 / self.exponente)
+
+    
